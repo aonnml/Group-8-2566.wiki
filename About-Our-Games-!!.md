@@ -6,6 +6,7 @@
 * https://drive.google.com/drive/folders/10WTvExDprDmJf98DOj-XEWBenEvXE7Nq?usp=drive_link
 
 ![EiEi](https://user-images.githubusercontent.com/141800168/270896313-c12d667d-7894-4b43-b434-9efc3e75fba9.jpg)
+![Screenshot 2023-10-03 215246](https://github.com/aonnml/Group-8-2566/assets/141800663/79a259a2-681a-4db7-bf73-53e91d7aed67)
 ![Screenshot 2023-10-03 214925](https://github.com/aonnml/Group-8-2566/assets/141800663/10d38e50-ade6-414b-ae18-0446299df805)
 ![43](https://github.com/aonnml/Group-8-2566/assets/141800663/aeb31e73-c66b-4e9f-aab2-831af2f86c5f)
 ![53](https://github.com/aonnml/Group-8-2566/assets/141800663/d98bfec5-6654-4bd9-a503-8a63f19ce32b)
