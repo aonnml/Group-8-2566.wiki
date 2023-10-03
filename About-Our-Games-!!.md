@@ -6,3 +6,5 @@
 * https://drive.google.com/drive/folders/10WTvExDprDmJf98DOj-XEWBenEvXE7Nq?usp=drive_link
 
 ![EiEi](https://user-images.githubusercontent.com/141800168/270896313-c12d667d-7894-4b43-b434-9efc3e75fba9.jpg)
+![43](https://github.com/aonnml/Group-8-2566/assets/141800663/aeb31e73-c66b-4e9f-aab2-831af2f86c5f)
+![53](https://github.com/aonnml/Group-8-2566/assets/141800663/d98bfec5-6654-4bd9-a503-8a63f19ce32b)
