@@ -2,10 +2,10 @@
 
           เกม Snake หรือ เกมงู คือเกมที่ใช้ movement ของผู้เล่นในการปรับเปลี่ยนทิศทางของงู เพื่อให้ตัวของงูนั้นได้ไปถึงอาหาร ณ จุดต่างๆ ของแมพ โดยแต่ละครั้ง ที่งูได้รับอาหารมากขึ้น ตัวของงูเองนั้นก็จะยาวขึ้นเช่นกัน โดย ตัวของงูนั้น หากชน ตัวของตัวเอง หรือขอบแมพ ต่างๆ จะ Game Over ทันที
 
-John Killer
-* https://scratch.mit.edu/projects/899302381
-Snake Game AI
-* https://drive.google.com/drive/folders/10WTvExDprDmJf98DOj-XEWBenEvXE7Nq?usp=drive_link
+* John Killer 
+> https://scratch.mit.edu/projects/899302381
+* Snake Game AI
+> https://drive.google.com/drive/folders/10WTvExDprDmJf98DOj-XEWBenEvXE7Nq?usp=drive_link
 
 ![EiEi](https://user-images.githubusercontent.com/141800168/270896313-c12d667d-7894-4b43-b434-9efc3e75fba9.jpg)
 ![Screenshot 2023-10-03 215246](https://github.com/aonnml/Group-8-2566/assets/141800663/79a259a2-681a-4db7-bf73-53e91d7aed67)
